@@ -1,4 +1,3 @@
-
 body {
     background-color: #1D4221;
     color: white;
@@ -6,12 +5,66 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 700px;
+    min-height: 100vh;
     margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
 }
 
 button {
     background-color: #64A712;
     color: white;
     font-family: "Bai Jamjuree", sans-serif;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4d830d;
+}
+
+.passo {
+    display: none;
+    text-align: center;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+/* Imagens */
+.passo img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 0 auto 20px;
+}
+
+/* Texto */
+.passo p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .passo img {
+        height: 220px;
+    }
+
+    button {
+        font-size: 14px;
+    }
 }
